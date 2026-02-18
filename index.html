@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DFS Maze Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen" class="screen active">
+        <h1>Maze Generator</h1>
+        <label>Maze Size: <input type="number" id="size" value="10" min="5" max="30"></label>
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="game-screen" class="screen">
+        <div class="stats">
+            Time: <span id="timer">0</span>s
+            <button onclick="quitGame()" class="quit-btn">Quit</button>
+        </div>
+        <div id="maze"></div>
+    </div>
+
+    <div id="game-over" class="screen">
+        <h1>You Escaped!</h1>
+        <p>Time Taken: <span id="final-time">0</span> seconds</p>
+        <button onclick="show('start-screen')">Main Menu</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
